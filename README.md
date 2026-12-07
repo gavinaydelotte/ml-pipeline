@@ -5,7 +5,7 @@ Business Problem
 Best Model -  GradientBoostingClassifier
 PyCaret Timer - 210 Seconds
 
-The PyCaret section ran in 213 s and took about 26 lines
+The PyCaret section ran in 78 s and took about 30 lines
 The scikit-learn section ran in 2 s and took about 53 lines
 PyCaret was more efficient per line of code and for finding a model; scikit-learn was faster to run and gave me full control over the final pipeline. 
 
@@ -48,4 +48,4 @@ Which parts did you write yourself, and which did you have an AI write? Why did 
 - I wrote the Class section, because it was easier to get the column labels myself and omit the unnecessary information from the data. 
 
 Name one thing the AI got wrong, left out, or that you had to change. If nothing, how did you check its work?
-- I had a tough time getting the AI to code properly with the original comparison with PyCharm. Specifically, getting it to search the fields correctly, but it eventually worked 
+- I had a tough time getting the AI to code properly with the original comparison with PyCaret. I had to go back after submitting and rerun for the proper Confusion Matrix. For some reason it was just spitting back the data not actually opening the Pycaret.
